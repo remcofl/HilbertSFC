@@ -9,7 +9,7 @@ nox.options.reuse_existing_virtualenvs = False
 nox.options.stop_on_first_error = False
 nox.options.default_venv_backend = "uv"
 
-PYTHON_VERSIONS: tuple[str, ...] = ("3.12", "3.13", "3.14")
+PYTHON_VERSIONS: tuple[str, ...] = ("3.12", "3.13", "3.14", "3.15")
 STRICT_OPTIONAL_TESTS = os.environ.get("HILBERTSFC_STRICT_OPTIONAL_TESTS") == "1"
 
 

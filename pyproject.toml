@@ -1,6 +1,6 @@
 [project]
 name = "hilbertsfc"
-version = "0.5.1"
+version = "0.5.2"
 description = "Ultra-fast 2D and 3D Hilbert space-filling curve encode/decode kernels (NumPy/Numba + PyTorch/Triton)."
 readme = "README.md"
 authors = [{ name = "Remco Leijenaar" }]
@@ -28,6 +28,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Topic :: Scientific/Engineering",
     "Topic :: Software Development :: Libraries",

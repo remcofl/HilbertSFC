@@ -55,16 +55,16 @@ jobs:
       - name: Build package
         run: uv build
 
-      - name: Smoke test wheel
+      - name: Smoke test wheel on Python 3.15
         run: >
-          uv run --no-cache --isolated --no-project --with dist/*.whl python -c "from
+          uv run --python 3.15 --no-cache --isolated --no-project --with dist/*.whl python -c "from
           hilbertsfc import hilbert_decode_2d, hilbert_encode_2d; i =
           hilbert_encode_2d(1, 2, nbits=2); assert hilbert_decode_2d(i, nbits=2)
           == (1, 2)"
 
-      - name: Smoke test source distribution
+      - name: Smoke test source distribution on Python 3.15
         run: >
-          uv run --no-cache --isolated --no-project --with dist/*.tar.gz python -c "from
+          uv run --python 3.15 --no-cache --isolated --no-project --with dist/*.tar.gz python -c "from
           hilbertsfc import hilbert_decode_3d, hilbert_encode_3d; i =
           hilbert_encode_3d(1, 2, 3, nbits=2); assert hilbert_decode_3d(i,
           nbits=2) == (1, 2, 3)"
