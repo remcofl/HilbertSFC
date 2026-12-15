@@ -73,6 +73,12 @@ If you're working on notebooks, docs, benches, or scripts, you can include optio
 
 For a list of all sessions, run `uvx nox --list`.
 
+On a CUDA machine, `test_torch_gpu-3.15(cu132)` and
+`test_torch_compile_gpu-3.15(cu132)` use the latest compatible PyTorch from the
+CUDA 13.2 index. Run `test_torch_cu132_min` to test the PyTorch floor on the
+oldest and newest supported Python versions. Set
+`HILBERTSFC_STRICT_OPTIONAL_TESTS=1` to treat missing GPU prerequisites as failures.
+
 ## Type hints and public API stubs
 
 Public function signatures are typed via stub files (`.pyi`) in the package directory.

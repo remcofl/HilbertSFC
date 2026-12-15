@@ -50,7 +50,7 @@ BACKENDS: dict[str, Callable[[], bool]] = {
 }
 
 GPU_BACKEND_VARIANTS = [
-    nox.param("cuda", "torch-cu130", id="cu130"),
+    nox.param("cuda", "torch-cu132", id="cu132"),
     nox.param("rocm", "torch-rocm", id="rocm"),
 ]
 
@@ -157,8 +157,20 @@ def test_torch_gpu(session: nox.Session, backend: str, torch_group: str) -> None
     _skip_if_backend_unavailable(session, backend)
 
     _install(session, project=True, groups=["test", torch_group])
+    _show_versions(session, torch=True)
 
     session.run("pytest", "-q", "-m", "torch and gpu and not compile")
+
+
+@nox.session(python=[PYTHON_VERSIONS[0], PYTHON_VERSIONS[-1]])
+def test_torch_cu132_min(session: nox.Session) -> None:
+    """Run eager and compiled CUDA 13.2 tests with the lowest supported Torch."""
+
+    _skip_if_backend_unavailable(session, "cuda")
+    _install(session, groups=["torch-cu132"], resolution="lowest-direct")
+    _install(session, project=True, groups=["test"])
+    _show_versions(session, torch=True)
+    session.run("pytest", "-q", "-m", "torch and gpu")
 
 
 @nox.session(python="3.12")
@@ -217,6 +229,7 @@ def test_torch_compile_gpu(
     _skip_if_backend_unavailable(session, backend)
 
     _install(session, project=True, groups=["test", torch_group])
+    _show_versions(session, torch=True)
 
     session.run("pytest", "-q", "-m", "compile and gpu")
 

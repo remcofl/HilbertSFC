@@ -51,11 +51,11 @@ By default, installing `hilbertsfc[torch]` pulls in a platform-default PyTorch b
 If you need a specific PyTorch, CUDA, or ROCm version, follow the official
 [PyTorch installation instructions](https://pytorch.org/get-started/locally/). Then install `hilbertsfc[torch]` as shown above.
 
-Alternatively, you can install it in one step by specifying the appropriate PyTorch wheel index, e.g., for CUDA 13.0:
+Alternatively, you can install it in one step by specifying the appropriate PyTorch wheel index, e.g., for CUDA 13.2:
 /// tab | pip
 
 ```bash
-pip install "hilbertsfc[torch]" --extra-index-url https://download.pytorch.org/whl/cu130
+pip install "hilbertsfc[torch]" --extra-index-url https://download.pytorch.org/whl/cu132
 ```
 
 ///
@@ -63,7 +63,7 @@ pip install "hilbertsfc[torch]" --extra-index-url https://download.pytorch.org/w
 /// tab | uv
 
 ```bash
-uv add "hilbertsfc[torch]" --index https://download.pytorch.org/whl/cu130 --index-strategy unsafe-best-match
+uv add "hilbertsfc[torch]" --index https://download.pytorch.org/whl/cu132 --index-strategy unsafe-best-match
 ```
 
 ///

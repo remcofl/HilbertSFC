@@ -79,11 +79,7 @@ test = ["pytest>=9.0.2", "pytest-cov>=7.1.0", "pytest-xdist>=3.8.0"]
 # Backend groups define supported Torch versions and select the wheel index.
 torch-cpu = ["torch>=2.5.0"]
 torch-cu118 = ["torch>=2.5.0,<=2.7.1"]
-torch-cu130 = [
-    "torch>=2.9.0",
-    # CUDA 13.0 PyTorch wheels only declare Triton for Python <3.15.
-    "triton>=3.9.0 ; sys_platform == 'linux' and python_version == '3.15'",
-]
+torch-cu132 = ["torch>=2.15.0"]
 torch-rocm = [
     "torch>=2.11.0,<=2.14.0 ; sys_platform == 'linux'",
     "triton-rocm>=3.6.0 ; sys_platform == 'linux'",
@@ -147,7 +143,7 @@ conflicts = [
     [
         { group = "torch-cpu" },
         { group = "torch-cu118" },
-        { group = "torch-cu130" },
+        { group = "torch-cu132" },
         { group = "torch-rocm" },
     ],
 ]
@@ -155,7 +151,7 @@ conflicts = [
 torch = [
     { index = "pytorch-cpu", group = "torch-cpu" },
     { index = "pytorch-cu118", group = "torch-cu118" },
-    { index = "pytorch-cu130", group = "torch-cu130" },
+    { index = "pytorch-cu132", group = "torch-cu132" },
     { index = "pytorch-rocm", group = "torch-rocm", marker = "sys_platform == 'linux'" },
 ]
 triton-rocm = [
@@ -174,8 +170,8 @@ url = "https://download.pytorch.org/whl/cu118"
 explicit = true
 
 [[tool.uv.index]]
-name = "pytorch-cu130"
-url = "https://download.pytorch.org/whl/cu130"
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
 explicit = true
 
 [[tool.uv.index]]
