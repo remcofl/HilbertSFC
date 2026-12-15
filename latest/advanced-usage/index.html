@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -6,11 +8,13 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Ultra-fast 2D & 3D Hilbert space-filling curve encode/decode kernels, with Morton/z-order support.">
+        <meta name="description" content="Ultra-fast 2D &amp; 3D Hilbert space-filling curve encode&#x2f;decode kernels, with Morton&#x2f;z-order support.">
       
       
       
-        <link rel="canonical" href="https://remcofl.github.io/HilbertSFC/0.5.1/advanced-usage/">
+        <link rel="canonical" href="https://remcofl.github.io/HilbertSFC/0.5.2/advanced-usage/">
+      
+      
       
       
         <link rel="prev" href="../quickstart/">
@@ -23,7 +27,7 @@
       
       
       <link rel="icon" href="../img/favicon.png">
-      <meta name="generator" content="zensical-0.0.57">
+      <meta name="generator" content="zensical-0.1.3">
     
     
       
@@ -34,12 +38,13 @@
       
         
       
-      <link rel="stylesheet" href="../assets/stylesheets/modern/main.5da3a30f.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.e2cf241e.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.812a03bb.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -81,14 +86,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#advanced-usage" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -105,7 +107,7 @@
   </a>
 
             </div>
-            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL(".."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("..",location),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
           </aside>
         
       </div>
@@ -120,9 +122,10 @@
   <img src="../img/logo.png" alt="HilbertSFC">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -184,9 +187,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -641,20 +645,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   API Reference
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -678,10 +683,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -705,10 +710,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -751,18 +756,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Types
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -786,10 +792,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -813,18 +819,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -949,8 +957,10 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
   
 
@@ -1033,15 +1043,15 @@ speedup:    3.42x
 </div>
 <h2 id="pytorch-and-torchcompile">PyTorch and <code>torch.compile</code><a class="headerlink" href="#pytorch-and-torchcompile" title="Permanent link">&para;</a></h2>
 <p>HilbertSFC's PyTorch API is designed to integrate naturally with PyTorch and its <a href="https://docs.pytorch.org/tutorials/intermediate/torch_compile_tutorial.html">compiler stack</a>. Unlike the Numba backend, which exposes scalar kernels via <em>kernel accessors</em> for manual embedding into <code>@numba.njit</code> code, the PyTorch API lets you compose tensor operations normally and wrap the code with a <a href="https://pytorch.org/docs/stable/generated/torch.compile.html"><code>torch.compile</code></a> to optimize the surrounding tensor computation graph.</p>
-<p>HilbertSFC is designed to work cleanly with this model. The main requirement for a graph-break-free capture of hilbert functions is that <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;precache_compile_luts&lt;/span&gt;" href="../api/torch/#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a> must be called before entering the compiled region. This ensures the kernel lookup tables are loaded and cached outside the compiled region. This avoids graph breaks and extra overhead, and is required for <code>fullgraph=True</code>. See the <a href="../quickstart/#use-with-torchcompile"><code>torch.compile</code> example in the Quick start</a>.</p>
+<p>HilbertSFC is designed to work cleanly with this model. The main requirement for a graph-break-free capture of hilbert functions is that <a class="autorefs autorefs-internal" title="precache_compile_luts" href="../api/torch/#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a> must be called before entering the compiled region. This ensures the kernel lookup tables are loaded and cached outside the compiled region. This avoids graph breaks and extra overhead, and is required for <code>fullgraph=True</code>. See the <a href="../quickstart/#use-with-torchcompile"><code>torch.compile</code> example in the Quick start</a>.</p>
 <h3 id="automatic-backend-selection">Automatic backend selection<a class="headerlink" href="#automatic-backend-selection" title="Permanent link">&para;</a></h3>
 <p>By default the dispatcher chooses the most suitable implementation for the given tensors and execution context. On CPU, the default backend is Numba, but inside <code>torch.compile</code> it switches to the Torch backend, since the Numba path is not <code>torch.compile</code>-friendly. This allows HilbertSFC and surrounding ATen operations to be optimized together by Torch Inductor (or other compiler backends).</p>
 <p>On CUDA and ROCm, both the Torch backend and the Triton backend can participate in compiled graphs and be fused with surrounding tensor operations. By default, the Triton backend is used when available and when the tensors are contiguous; otherwise execution falls back to the Torch backend.</p>
 <p>The backends can also be manually selected with the <code>cpu_backend</code> or <code>gpu_backend</code> options, if you want to force a specific implementation. See the <a href="../api/torch/">API reference</a> for more details.</p>
 <h2 id="cache-behavior">Cache behavior<a class="headerlink" href="#cache-behavior" title="Permanent link">&para;</a></h2>
 <p>HilbertSFC uses caches to avoid repeated setup overhead, and in normal use you usually do not need to manage them manually. Cache clearing is mainly useful in benchmarks, tests, or when you want to reset state explicitly.</p>
-<p>For the core process-wide caches, use <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_all_caches&lt;/span&gt;" href="../api/hilbertsfc/#hilbertsfc.clear_all_caches"><code>clear_all_caches</code></a>. This clears the registered Numba kernel-builder caches and the process-wide LUT caches.</p>
-<p>Torch-side LUT tensor caches are managed separately on a per-device basis and are not affected by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_all_caches&lt;/span&gt;" href="../api/hilbertsfc/#hilbertsfc.clear_all_caches"><code>clear_all_caches</code></a>. You can free the associated device memory with <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_torch_lut_caches&lt;/span&gt;" href="../api/torch/#hilbertsfc.torch.clear_torch_lut_caches"><code>clear_torch_lut_caches</code></a>.</p>
+<p>For the core process-wide caches, use <a class="autorefs autorefs-internal" title="clear_all_caches" href="../api/hilbertsfc/#hilbertsfc.clear_all_caches"><code>clear_all_caches</code></a>. This clears the registered Numba kernel-builder caches and the process-wide LUT caches.</p>
+<p>Torch-side LUT tensor caches are managed separately on a per-device basis and are not affected by <a class="autorefs autorefs-internal" title="clear_all_caches" href="../api/hilbertsfc/#hilbertsfc.clear_all_caches"><code>clear_all_caches</code></a>. You can free the associated device memory with <a class="autorefs autorefs-internal" title="clear_torch_lut_caches" href="../api/torch/#hilbertsfc.torch.clear_torch_lut_caches"><code>clear_torch_lut_caches</code></a>.</p>
 
 
 
@@ -1153,7 +1163,7 @@ speedup:    3.42x
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -1161,10 +1171,15 @@ speedup:    3.42x
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"search":"../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
     
     
-      <script src="../assets/javascripts/bundle.49251538.min.js"></script>
+      <script src="../assets/javascripts/bundle.9e76c64c.min.js"></script>
+      
       
         <script src="../javascripts/external-links.js"></script>
       

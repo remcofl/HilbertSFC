@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/advanced-usage/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/api/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/api/hilbertsfc/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/api/torch/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/api/types/torch-types/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/api/types/types/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/benchmarks/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/0.5.2/quickstart/</loc>
+      </url>
+</urlset>

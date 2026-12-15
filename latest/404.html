@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -6,7 +8,9 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Ultra-fast 2D & 3D Hilbert space-filling curve encode/decode kernels, with Morton/z-order support.">
+        <meta name="description" content="Ultra-fast 2D &amp; 3D Hilbert space-filling curve encode&#x2f;decode kernels, with Morton&#x2f;z-order support.">
+      
+      
       
       
       
@@ -16,8 +20,8 @@
         
       
       
-      <link rel="icon" href="/HilbertSFC/0.5.1/img/favicon.png">
-      <meta name="generator" content="zensical-0.0.57">
+      <link rel="icon" href="/HilbertSFC/0.5.2/img/favicon.png">
+      <meta name="generator" content="zensical-0.1.3">
     
     
       
@@ -28,12 +32,13 @@
       
         
       
-      <link rel="stylesheet" href="/HilbertSFC/0.5.1/assets/stylesheets/modern/main.5da3a30f.min.css">
+      <link rel="stylesheet" href="/HilbertSFC/0.5.2/assets/stylesheets/modern/main.e2cf241e.min.css">
       
         
           
         
-        <link rel="stylesheet" href="/HilbertSFC/0.5.1/assets/stylesheets/modern/palette.812a03bb.min.css">
+        <link rel="stylesheet" href="/HilbertSFC/0.5.2/assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -52,9 +57,9 @@
       
     
     
-      <link rel="stylesheet" href="/HilbertSFC/0.5.1/stylesheets/extra.css">
+      <link rel="stylesheet" href="/HilbertSFC/0.5.2/stylesheets/extra.css">
     
-    <script>__md_scope=new URL("/HilbertSFC/0.5.1",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("/HilbertSFC/0.5.2",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -75,13 +80,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        <a href="#__skip" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -93,12 +96,12 @@
             <div class="md-banner__inner md-grid md-typeset">
               
   You're not viewing the latest version.
-  <a href="..//HilbertSFC/0.5.1">
+  <a href="..//HilbertSFC/0.5.2">
     <strong>Click here to go to latest.</strong>
   </a>
 
             </div>
-            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("/HilbertSFC/0.5.1"),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("/HilbertSFC/0.5.2",location),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
           </aside>
         
       </div>
@@ -108,14 +111,15 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="/HilbertSFC/0.5.1/" title="HilbertSFC" class="md-header__button md-logo" aria-label="HilbertSFC" data-md-component="logo">
+    <a href="/HilbertSFC/0.5.2/" title="HilbertSFC" class="md-header__button md-logo" aria-label="HilbertSFC" data-md-component="logo">
       
-  <img src="/HilbertSFC/0.5.1/img/logo.png" alt="HilbertSFC">
+  <img src="/HilbertSFC/0.5.2/img/logo.png" alt="HilbertSFC">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -177,9 +181,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -221,7 +226,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="/HilbertSFC/0.5.1/" class="md-tabs__link">
+      <a href="/HilbertSFC/0.5.2/" class="md-tabs__link">
         
   
   Home
@@ -237,7 +242,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="/HilbertSFC/0.5.1/quickstart/" class="md-tabs__link">
+      <a href="/HilbertSFC/0.5.2/quickstart/" class="md-tabs__link">
         
   
   Quick start
@@ -253,7 +258,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="/HilbertSFC/0.5.1/advanced-usage/" class="md-tabs__link">
+      <a href="/HilbertSFC/0.5.2/advanced-usage/" class="md-tabs__link">
         
   
   Advanced usage
@@ -269,7 +274,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="/HilbertSFC/0.5.1/benchmarks/" class="md-tabs__link">
+      <a href="/HilbertSFC/0.5.2/benchmarks/" class="md-tabs__link">
         
   
   Benchmarks
@@ -302,7 +307,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="/HilbertSFC/0.5.1/api/" class="md-tabs__link">
+        <a href="/HilbertSFC/0.5.2/api/" class="md-tabs__link">
           
   
   API Reference
@@ -335,9 +340,9 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="/HilbertSFC/0.5.1/" title="HilbertSFC" class="md-nav__button md-logo" aria-label="HilbertSFC" data-md-component="logo">
+    <a href="/HilbertSFC/0.5.2/" title="HilbertSFC" class="md-nav__button md-logo" aria-label="HilbertSFC" data-md-component="logo">
       
-  <img src="/HilbertSFC/0.5.1/img/logo.png" alt="HilbertSFC">
+  <img src="/HilbertSFC/0.5.2/img/logo.png" alt="HilbertSFC">
 
     </a>
     HilbertSFC
@@ -364,7 +369,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/" class="md-nav__link">
         
   
   
@@ -390,7 +395,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/quickstart/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/quickstart/" class="md-nav__link">
         
   
   
@@ -416,7 +421,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/advanced-usage/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/advanced-usage/" class="md-nav__link">
         
   
   
@@ -442,7 +447,7 @@
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/benchmarks/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/benchmarks/" class="md-nav__link">
         
   
   
@@ -495,7 +500,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="/HilbertSFC/0.5.1/api/" class="md-nav__link ">
+            <a href="/HilbertSFC/0.5.2/api/" class="md-nav__link ">
               
   
   
@@ -518,26 +523,27 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   API Reference
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/api/hilbertsfc/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/api/hilbertsfc/" class="md-nav__link">
         
   
   
@@ -555,16 +561,16 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/api/torch/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/api/torch/" class="md-nav__link">
         
   
   
@@ -582,10 +588,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -628,24 +634,25 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Types
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/api/types/types/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/api/types/types/" class="md-nav__link">
         
   
   
@@ -663,16 +670,16 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
   
     <li class="md-nav__item">
-      <a href="/HilbertSFC/0.5.1/api/types/torch-types/" class="md-nav__link">
+      <a href="/HilbertSFC/0.5.2/api/types/torch-types/" class="md-nav__link">
         
   
   
@@ -690,18 +697,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -742,6 +751,7 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
   <h1>404 - Not found</h1>
 
@@ -803,7 +813,7 @@
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -811,12 +821,17 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"/HilbertSFC/0.5.1","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"search":"/HilbertSFC/0.5.1/assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
-    
-    
-      <script src="/HilbertSFC/0.5.1/assets/javascripts/bundle.49251538.min.js"></script>
       
-        <script src="/HilbertSFC/0.5.1/javascripts/external-links.js"></script>
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"/HilbertSFC/0.5.2","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"redirect":null,"search":"/HilbertSFC/0.5.2/assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
+    
+    
+      <script src="/HilbertSFC/0.5.2/assets/javascripts/bundle.9e76c64c.min.js"></script>
+      
+      
+        <script src="/HilbertSFC/0.5.2/javascripts/external-links.js"></script>
       
     
   </body>
