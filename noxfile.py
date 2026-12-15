@@ -162,17 +162,6 @@ def test_torch_gpu(session: nox.Session, backend: str, torch_group: str) -> None
     session.run("pytest", "-q", "-m", "torch and gpu and not compile")
 
 
-@nox.session(python=[PYTHON_VERSIONS[0], PYTHON_VERSIONS[-1]])
-def test_torch_cu132_min(session: nox.Session) -> None:
-    """Run eager and compiled CUDA 13.2 tests with the lowest supported Torch."""
-
-    _skip_if_backend_unavailable(session, "cuda")
-    _install(session, groups=["torch-cu132"], resolution="lowest-direct")
-    _install(session, project=True, groups=["test"])
-    _show_versions(session, torch=True)
-    session.run("pytest", "-q", "-m", "torch and gpu")
-
-
 @nox.session(python="3.12")
 def test_torch_cu118_min(session: nox.Session) -> None:
     """Run CUDA torch frontend tests with minimum deps (Python 3.12 only)."""

@@ -75,8 +75,8 @@ For a list of all sessions, run `uvx nox --list`.
 
 On a CUDA machine, `test_torch_gpu-3.15(cu132)` and
 `test_torch_compile_gpu-3.15(cu132)` use the latest compatible PyTorch from the
-CUDA 13.2 index. Run `test_torch_cu132_min` to test the PyTorch floor on the
-oldest and newest supported Python versions. Set
+CUDA 13.2 index. The `test_torch_cu118_min` and `test_torch_compile_cu118_min`
+sessions test the PyTorch floor on Python 3.12 with CUDA 11.8. Set
 `HILBERTSFC_STRICT_OPTIONAL_TESTS=1` to treat missing GPU prerequisites as failures.
 
 ## Type hints and public API stubs
