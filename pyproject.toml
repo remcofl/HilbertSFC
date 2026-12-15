@@ -134,6 +134,8 @@ markers = [
 filterwarnings = [
     # PyTorch emits a DeprecationWarning from torch.jit._script on import.
     "ignore:.*torch\\.jit\\.script_method.*:DeprecationWarning:torch\\.jit\\._script",
+    # Triton 3.9 warns about a floating-point default that does not affect our integer kernels.
+    'ignore:^TRITON_DEFAULT_FP_FUSION is unset\x3a defaulting to FP fusion ENABLED for backward compatibility in Triton 3\.9\.:UserWarning:^triton\.knobs$',
 ]
 
 [tool.uv]
