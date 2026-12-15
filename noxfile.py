@@ -9,7 +9,7 @@ nox.options.reuse_existing_virtualenvs = False
 nox.options.stop_on_first_error = False
 nox.options.default_venv_backend = "uv"
 
-PYTHON_VERSIONS: tuple[str, ...] = ("3.12", "3.13", "3.14")
+PYTHON_VERSIONS: tuple[str, ...] = ("3.12", "3.13", "3.14", "3.15")
 STRICT_OPTIONAL_TESTS = os.environ.get("HILBERTSFC_STRICT_OPTIONAL_TESTS") == "1"
 
 
@@ -50,7 +50,7 @@ BACKENDS: dict[str, Callable[[], bool]] = {
 }
 
 GPU_BACKEND_VARIANTS = [
-    nox.param("cuda", "torch-cu130", id="cu130"),
+    nox.param("cuda", "torch-cu132", id="cu132"),
     nox.param("rocm", "torch-rocm", id="rocm"),
 ]
 
@@ -157,6 +157,7 @@ def test_torch_gpu(session: nox.Session, backend: str, torch_group: str) -> None
     _skip_if_backend_unavailable(session, backend)
 
     _install(session, project=True, groups=["test", torch_group])
+    _show_versions(session, torch=True)
 
     session.run("pytest", "-q", "-m", "torch and gpu and not compile")
 
@@ -217,6 +218,7 @@ def test_torch_compile_gpu(
     _skip_if_backend_unavailable(session, backend)
 
     _install(session, project=True, groups=["test", torch_group])
+    _show_versions(session, torch=True)
 
     session.run("pytest", "-q", "-m", "compile and gpu")
 

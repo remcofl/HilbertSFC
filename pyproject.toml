@@ -1,6 +1,6 @@
 [project]
 name = "hilbertsfc"
-version = "0.5.1"
+version = "0.5.2"
 description = "Ultra-fast 2D and 3D Hilbert space-filling curve encode/decode kernels (NumPy/Numba + PyTorch/Triton)."
 readme = "README.md"
 authors = [{ name = "Remco Leijenaar" }]
@@ -28,6 +28,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: Implementation :: CPython",
     "Topic :: Scientific/Engineering",
     "Topic :: Software Development :: Libraries",
@@ -78,7 +79,7 @@ test = ["pytest>=9.0.2", "pytest-cov>=7.1.0", "pytest-xdist>=3.8.0"]
 # Backend groups define supported Torch versions and select the wheel index.
 torch-cpu = ["torch>=2.5.0"]
 torch-cu118 = ["torch>=2.5.0,<=2.7.1"]
-torch-cu130 = ["torch>=2.9.0"]
+torch-cu132 = ["torch>=2.15.0"]
 torch-rocm = [
     "torch>=2.11.0,<=2.14.0 ; sys_platform == 'linux'",
     "triton-rocm>=3.6.0 ; sys_platform == 'linux'",
@@ -133,6 +134,8 @@ markers = [
 filterwarnings = [
     # PyTorch emits a DeprecationWarning from torch.jit._script on import.
     "ignore:.*torch\\.jit\\.script_method.*:DeprecationWarning:torch\\.jit\\._script",
+    # Triton 3.9 warns about a floating-point default that does not affect our integer kernels.
+    'ignore:^TRITON_DEFAULT_FP_FUSION is unset\x3a defaulting to FP fusion ENABLED for backward compatibility in Triton 3\.9\.:UserWarning:^triton\.knobs$',
 ]
 
 [tool.uv]
@@ -142,7 +145,7 @@ conflicts = [
     [
         { group = "torch-cpu" },
         { group = "torch-cu118" },
-        { group = "torch-cu130" },
+        { group = "torch-cu132" },
         { group = "torch-rocm" },
     ],
 ]
@@ -150,7 +153,7 @@ conflicts = [
 torch = [
     { index = "pytorch-cpu", group = "torch-cpu" },
     { index = "pytorch-cu118", group = "torch-cu118" },
-    { index = "pytorch-cu130", group = "torch-cu130" },
+    { index = "pytorch-cu132", group = "torch-cu132" },
     { index = "pytorch-rocm", group = "torch-rocm", marker = "sys_platform == 'linux'" },
 ]
 triton-rocm = [
@@ -169,8 +172,8 @@ url = "https://download.pytorch.org/whl/cu118"
 explicit = true
 
 [[tool.uv.index]]
-name = "pytorch-cu130"
-url = "https://download.pytorch.org/whl/cu130"
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
 explicit = true
 
 [[tool.uv.index]]
