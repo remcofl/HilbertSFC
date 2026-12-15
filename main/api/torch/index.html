@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -6,11 +8,13 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Ultra-fast 2D & 3D Hilbert space-filling curve encode/decode kernels, with Morton/z-order support.">
+        <meta name="description" content="Ultra-fast 2D &amp; 3D Hilbert space-filling curve encode&#x2f;decode kernels, with Morton&#x2f;z-order support.">
       
       
       
         <link rel="canonical" href="https://remcofl.github.io/HilbertSFC/main/api/torch/">
+      
+      
       
       
         <link rel="prev" href="../hilbertsfc/">
@@ -23,7 +27,7 @@
       
       
       <link rel="icon" href="../../img/favicon.png">
-      <meta name="generator" content="zensical-0.0.57">
+      <meta name="generator" content="zensical-0.1.3">
     
     
       
@@ -34,12 +38,13 @@
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.5da3a30f.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.e2cf241e.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.812a03bb.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -81,14 +86,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#hilbertsfctorch" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -105,7 +107,7 @@
   </a>
 
             </div>
-            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../.."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../..",location),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
           </aside>
         
       </div>
@@ -120,9 +122,10 @@
   <img src="../../img/logo.png" alt="HilbertSFC">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -184,9 +187,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -532,20 +536,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   API Reference
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
   
@@ -569,10 +574,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
     
@@ -820,10 +825,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -866,18 +871,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Types
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -901,10 +907,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -928,18 +934,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -1174,8 +1182,10 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
   
 
@@ -1184,22 +1194,22 @@
 <h3 id="core-apis">Core APIs<a class="headerlink" href="#core-apis" title="Permanent link">&para;</a></h3>
 <h4 id="hilbert">Hilbert<a class="headerlink" href="#hilbert" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_2d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_encode_2d"><code>hilbert_encode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_2d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_decode_2d"><code>hilbert_decode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_3d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_encode_3d"><code>hilbert_encode_3d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_3d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_decode_3d"><code>hilbert_decode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_encode_2d" href="./#hilbertsfc.torch.hilbert_encode_2d"><code>hilbert_encode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_decode_2d" href="./#hilbertsfc.torch.hilbert_decode_2d"><code>hilbert_decode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_encode_3d" href="./#hilbertsfc.torch.hilbert_encode_3d"><code>hilbert_encode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_decode_3d" href="./#hilbertsfc.torch.hilbert_decode_3d"><code>hilbert_decode_3d</code></a></li>
 </ul>
 <h4 id="morton">Morton<a class="headerlink" href="#morton" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_encode_2d&lt;/span&gt;" href="./#hilbertsfc.torch.morton_encode_2d"><code>morton_encode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_decode_2d&lt;/span&gt;" href="./#hilbertsfc.torch.morton_decode_2d"><code>morton_decode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_encode_3d&lt;/span&gt;" href="./#hilbertsfc.torch.morton_encode_3d"><code>morton_encode_3d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_decode_3d&lt;/span&gt;" href="./#hilbertsfc.torch.morton_decode_3d"><code>morton_decode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_encode_2d" href="./#hilbertsfc.torch.morton_encode_2d"><code>morton_encode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_decode_2d" href="./#hilbertsfc.torch.morton_decode_2d"><code>morton_decode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_encode_3d" href="./#hilbertsfc.torch.morton_encode_3d"><code>morton_encode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_decode_3d" href="./#hilbertsfc.torch.morton_decode_3d"><code>morton_decode_3d</code></a></li>
 </ul>
 <h3 id="cache-management">Cache Management<a class="headerlink" href="#cache-management" title="Permanent link">&para;</a></h3>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;precache_compile_luts&lt;/span&gt;" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_torch_lut_caches&lt;/span&gt;" href="./#hilbertsfc.torch.clear_torch_lut_caches"><code>clear_torch_lut_caches</code></a></li>
+<li><a class="autorefs autorefs-internal" title="precache_compile_luts" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a></li>
+<li><a class="autorefs autorefs-internal" title="clear_torch_lut_caches" href="./#hilbertsfc.torch.clear_torch_lut_caches"><code>clear_torch_lut_caches</code></a></li>
 </ul>
 
 
@@ -1244,14 +1254,14 @@ integer <code>torch.Tensor</code> inputs.</p>
 
 
 <a href="#hilbertsfc.torch.hilbert_encode_2d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Encode 2D integer coordinates to Hilbert indices.</p>
 <p>This function provides a PyTorch equivalent of
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_2d&lt;/span&gt;" href="../hilbertsfc/#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a>. It accepts
+<a class="autorefs autorefs-internal" title="hilbert_encode_2d" href="../hilbertsfc/#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a>. It accepts
 integer <code>torch.Tensor</code> of arbitrary shape on any device, and dispatches
 to backend-specific implementations depending on device and backend settings.</p>
 
@@ -1353,7 +1363,7 @@ dtype wide enough to hold <code>2 * nbits</code> bits.</p>
                 <code>lut_cache</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1394,7 +1404,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>cpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1417,7 +1427,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>gpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1443,7 +1453,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>triton_tuning</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1545,7 +1555,7 @@ Triton kernel fails at runtime.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>When using this function with <code>torch.compile</code>, call
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;precache_compile_luts&lt;/span&gt;" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
+<a class="autorefs autorefs-internal" title="precache_compile_luts" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
 before compilation. This avoids materialization of LUTs inside the
 compiled region, which causes graph breaks, extra overhead, and failure
 with <code>fullgraph=True</code>.</p>
@@ -1568,14 +1578,14 @@ with <code>fullgraph=True</code>.</p>
 
 
 <a href="#hilbertsfc.torch.hilbert_decode_2d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Decode Hilbert indices to 2D integer coordinates.</p>
 <p>This function provides a PyTorch equivalent of
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_2d&lt;/span&gt;" href="../hilbertsfc/#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a>. It accepts
+<a class="autorefs autorefs-internal" title="hilbert_decode_2d" href="../hilbertsfc/#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a>. It accepts
 integer <code>torch.Tensor</code> of arbitrary shape on any device, and dispatches
 to backend-specific implementations depending on device and backend settings.</p>
 
@@ -1677,7 +1687,7 @@ dtype wide enough to hold <code>nbits</code> bits.</p>
                 <code>lut_cache</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1718,7 +1728,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>cpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1741,7 +1751,7 @@ in which case the torch backend is used.</li>
                 <code>gpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1766,7 +1776,7 @@ inputs/outputs; raises on violation or kernel failure.</li>
                 <code>triton_tuning</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1868,7 +1878,7 @@ Triton kernel fails at runtime.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>When using this function with <code>torch.compile</code>, call
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;precache_compile_luts&lt;/span&gt;" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
+<a class="autorefs autorefs-internal" title="precache_compile_luts" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
 before compilation. This avoids materialization of LUTs inside the
 compiled region, which causes graph breaks, extra overhead, and failure
 with <code>fullgraph=True</code>.</p>
@@ -1891,14 +1901,14 @@ with <code>fullgraph=True</code>.</p>
 
 
 <a href="#hilbertsfc.torch.hilbert_encode_3d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Encode 3D integer coordinates to Hilbert indices.</p>
 <p>This function provides a PyTorch equivalent of
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_3d&lt;/span&gt;" href="../hilbertsfc/#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a>. It accepts
+<a class="autorefs autorefs-internal" title="hilbert_encode_3d" href="../hilbertsfc/#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a>. It accepts
 integer <code>torch.Tensor</code> of arbitrary shape on any device, and dispatches
 to backend-specific implementations depending on device and backend settings.</p>
 
@@ -2017,7 +2027,7 @@ dtype wide enough to hold <code>3 * nbits</code> bits.</p>
                 <code>lut_cache</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2058,7 +2068,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>cpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2081,7 +2091,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>gpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2106,7 +2116,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>triton_tuning</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2208,7 +2218,7 @@ Triton kernel fails at runtime.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>When using this function with <code>torch.compile</code>, call
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;precache_compile_luts&lt;/span&gt;" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
+<a class="autorefs autorefs-internal" title="precache_compile_luts" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
 before compilation. This avoids materialization of LUTs inside the
 compiled region, which causes graph breaks, extra overhead, and failure
 with <code>fullgraph=True</code>.</p>
@@ -2231,14 +2241,14 @@ with <code>fullgraph=True</code>.</p>
 
 
 <a href="#hilbertsfc.torch.hilbert_decode_3d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">lut_cache</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></span> <span class="o">=</span> <span class="s1">'device'</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Decode Hilbert indices to 3D integer coordinates.</p>
 <p>This function provides a PyTorch equivalent of
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_3d&lt;/span&gt;" href="../hilbertsfc/#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a>. It accepts
+<a class="autorefs autorefs-internal" title="hilbert_decode_3d" href="../hilbertsfc/#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a>. It accepts
 integer <code>torch.Tensor</code> of arbitrary shape on any device, and dispatches
 to backend-specific implementations depending on device and backend settings.</p>
 
@@ -2358,7 +2368,7 @@ dtype wide enough to hold <code>nbits</code> bits.</p>
                 <code>lut_cache</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchCacheMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchCacheMode (hilbertsfc.torch._luts.TorchCacheMode)" href="../types/torch-types/#hilbertsfc.torch.types.TorchCacheMode">TorchCacheMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2399,7 +2409,7 @@ not a scalar tensor. If <code>None</code>, a heuristic is used.</p>
                 <code>cpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2422,7 +2432,7 @@ in which case the torch backend is used.</li>
                 <code>gpu_backend</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
+                  <code><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2447,7 +2457,7 @@ inputs/outputs; raises on violation or kernel failure.</li>
                 <code>triton_tuning</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2550,7 +2560,7 @@ Triton kernel fails at runtime.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>When using this function with <code>torch.compile</code>, call
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;precache_compile_luts&lt;/span&gt;" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
+<a class="autorefs autorefs-internal" title="precache_compile_luts" href="./#hilbertsfc.torch.precache_compile_luts"><code>precache_compile_luts</code></a>
 before compilation. This avoids materialization of LUTs inside the
 compiled region, which causes graph breaks, extra overhead, and failure
 with <code>fullgraph=True</code>.</p>
@@ -2573,14 +2583,14 @@ with <code>fullgraph=True</code>.</p>
 
 
 <a href="#hilbertsfc.torch.morton_encode_2d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Encode 2D integer coordinate tensors to Morton (Z-order) indices.</p>
 <p>API semantics for parameters, returns, and errors match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_2d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_encode_2d"><code>hilbert_encode_2d</code></a>,
+<a class="autorefs autorefs-internal" title="hilbert_encode_2d" href="./#hilbertsfc.torch.hilbert_encode_2d"><code>hilbert_encode_2d</code></a>,
 except that Morton kernels do not use lookup tables and therefore do not
 accept <code>lut_cache</code>.</p>
 
@@ -2602,14 +2612,14 @@ accept <code>lut_cache</code>.</p>
 
 
 <a href="#hilbertsfc.torch.morton_decode_2d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Decode Morton (Z-order) index tensors to 2D integer coordinates.</p>
 <p>API semantics for parameters, returns, and errors match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_2d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_decode_2d"><code>hilbert_decode_2d</code></a>,
+<a class="autorefs autorefs-internal" title="hilbert_decode_2d" href="./#hilbertsfc.torch.hilbert_decode_2d"><code>hilbert_decode_2d</code></a>,
 except that Morton kernels do not use lookup tables and therefore do not
 accept <code>lut_cache</code>.</p>
 
@@ -2631,14 +2641,14 @@ accept <code>lut_cache</code>.</p>
 
 
 <a href="#hilbertsfc.torch.morton_encode_3d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Encode 3D integer coordinate tensors to Morton (Z-order) indices.</p>
 <p>API semantics for parameters, returns, and errors match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_3d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_encode_3d"><code>hilbert_encode_3d</code></a>,
+<a class="autorefs autorefs-internal" title="hilbert_encode_3d" href="./#hilbertsfc.torch.hilbert_encode_3d"><code>hilbert_encode_3d</code></a>,
 except that Morton kernels do not use lookup tables and therefore do not
 accept <code>lut_cache</code>.</p>
 
@@ -2660,14 +2670,14 @@ accept <code>lut_cache</code>.</p>
 
 
 <a href="#hilbertsfc.torch.morton_decode_3d" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;CPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;GPUBackend&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TritonTuningMode&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">cpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="CPUBackend (hilbertsfc.torch._dispatch_common.CPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.CPUBackend">CPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">gpu_backend</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="GPUBackend (hilbertsfc.torch._dispatch_common.GPUBackend)" href="../types/torch-types/#hilbertsfc.torch.types.GPUBackend">GPUBackend</a></span> <span class="o">=</span> <span class="s1">'auto'</span><span class="p">,</span> <span class="n">triton_tuning</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TritonTuningMode (hilbertsfc.torch._tuning_mode.TritonTuningMode)" href="../types/torch-types/#hilbertsfc.torch.types.TritonTuningMode">TritonTuningMode</a></span> <span class="o">=</span> <span class="s1">'heuristic'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" title="torch.Tensor" href="https://docs.pytorch.org/docs/2.11/tensors.html#torch.Tensor">Tensor</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Decode Morton (Z-order) index tensors to 3D integer coordinates.</p>
 <p>API semantics for parameters, returns, and errors match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_3d&lt;/span&gt;" href="./#hilbertsfc.torch.hilbert_decode_3d"><code>hilbert_decode_3d</code></a>,
+<a class="autorefs autorefs-internal" title="hilbert_decode_3d" href="./#hilbertsfc.torch.hilbert_decode_3d"><code>hilbert_decode_3d</code></a>,
 except that Morton kernels do not use lookup tables and therefore do not
 accept <code>lut_cache</code>.</p>
 
@@ -2689,7 +2699,7 @@ accept <code>lut_cache</code>.</p>
 
 
 <a href="#hilbertsfc.torch.precache_compile_luts" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">precache_compile_luts</span><span class="p">(</span><span class="n">device</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchDeviceLike&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">op</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchHilbertOp&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></span> <span class="o">=</span> <span class="s1">'all'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">precache_compile_luts</span><span class="p">(</span><span class="n">device</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchDeviceLike (hilbertsfc.torch._luts.TorchDeviceLike)" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">op</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchHilbertOp (hilbertsfc.torch._luts.TorchHilbertOp)" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></span> <span class="o">=</span> <span class="s1">'all'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -2718,7 +2728,7 @@ which can cause graph breaks, extra overhead, and failure with
                 <code>device</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchDeviceLike&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchDeviceLike (hilbertsfc.torch._luts.TorchDeviceLike)" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2735,7 +2745,7 @@ which can cause graph breaks, extra overhead, and failure with
                 <code>op</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchHilbertOp&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchHilbertOp (hilbertsfc.torch._luts.TorchHilbertOp)" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2779,7 +2789,7 @@ that may not be used outside compiled regions.</p>
 
 
 <a href="#hilbertsfc.torch.clear_torch_lut_caches" class="headerlink" title="Permanent link">&para;</a></h3>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">clear_torch_lut_caches</span><span class="p">(</span><span class="n">device</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchDeviceLike&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">op</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchHilbertOp&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></span> <span class="o">=</span> <span class="s1">'all'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">clear_torch_lut_caches</span><span class="p">(</span><span class="n">device</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchDeviceLike (hilbertsfc.torch._luts.TorchDeviceLike)" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">op</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TorchHilbertOp (hilbertsfc.torch._luts.TorchHilbertOp)" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></span> <span class="o">=</span> <span class="s1">'all'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -2803,7 +2813,7 @@ that may not be used outside compiled regions.</p>
                 <code>device</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchDeviceLike&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchDeviceLike (hilbertsfc.torch._luts.TorchDeviceLike)" href="../types/torch-types/#hilbertsfc.torch.types.TorchDeviceLike">TorchDeviceLike</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2820,7 +2830,7 @@ that may not be used outside compiled regions.</p>
                 <code>op</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TorchHilbertOp&lt;/span&gt;" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TorchHilbertOp (hilbertsfc.torch._luts.TorchHilbertOp)" href="../types/torch-types/#hilbertsfc.torch.types.TorchHilbertOp">TorchHilbertOp</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2843,7 +2853,7 @@ that may not be used outside compiled regions.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>This does <em>not</em> clear the root process-wide LUT cache. Use
-    <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_lut_caches&lt;/span&gt;" href="../hilbertsfc/#hilbertsfc.clear_lut_caches"><code>clear_lut_caches</code></a> for that.</p>
+    <a class="autorefs autorefs-internal" title="clear_lut_caches" href="../hilbertsfc/#hilbertsfc.clear_lut_caches"><code>clear_lut_caches</code></a> for that.</p>
 </details>
 
     </div>
@@ -2969,7 +2979,7 @@ that may not be used outside compiled regions.</p>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -2977,10 +2987,15 @@ that may not be used outside compiled regions.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"search":"../../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.49251538.min.js"></script>
+      <script src="../../assets/javascripts/bundle.9e76c64c.min.js"></script>
+      
       
         <script src="../../javascripts/external-links.js"></script>
       

@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -6,11 +8,13 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Ultra-fast 2D & 3D Hilbert space-filling curve encode/decode kernels, with Morton/z-order support.">
+        <meta name="description" content="Ultra-fast 2D &amp; 3D Hilbert space-filling curve encode&#x2f;decode kernels, with Morton&#x2f;z-order support.">
       
       
       
         <link rel="canonical" href="https://remcofl.github.io/HilbertSFC/main/api/hilbertsfc/">
+      
+      
       
       
         <link rel="prev" href="../">
@@ -23,7 +27,7 @@
       
       
       <link rel="icon" href="../../img/favicon.png">
-      <meta name="generator" content="zensical-0.0.57">
+      <meta name="generator" content="zensical-0.1.3">
     
     
       
@@ -34,12 +38,13 @@
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.5da3a30f.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/modern/main.e2cf241e.min.css">
       
         
           
         
-        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.812a03bb.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -81,14 +86,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer" aria-label="Navigation"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#hilbertsfc_1" class="md-skip">
-          Skip to content
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -105,7 +107,7 @@
   </a>
 
             </div>
-            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../.."),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
+            <script>var el=document.querySelector("[data-md-component=outdated]"),base=new URL("../..",location),outdated=__md_get("__outdated",sessionStorage,base);!0===outdated&&el&&(el.hidden=!1)</script>
           </aside>
         
       </div>
@@ -120,9 +122,10 @@
   <img src="../../img/logo.png" alt="HilbertSFC">
 
     </a>
-    <label class="md-header__button md-icon" for="__drawer" aria-label="Navigation">
+    <label class="md-header__button md-icon" for="__drawer">
       
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -184,9 +187,10 @@
     
       
       
-        <label class="md-header__button md-icon" for="__search" aria-label="Search">
+        <label class="md-header__button md-icon" for="__search">
           
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
         </label>
         <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
   <button type="button" class="md-search__button">
@@ -532,20 +536,21 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   API Reference
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+              
+                
+                  
   
   
     
@@ -948,10 +953,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -975,10 +980,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1021,18 +1026,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
   Types
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -1056,10 +1062,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1083,18 +1089,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -1484,8 +1492,10 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
+
   
   
 
@@ -1494,38 +1504,38 @@
 <h3 id="core-apis">Core APIs<a class="headerlink" href="#core-apis" title="Permanent link">&para;</a></h3>
 <h4 id="hilbert">Hilbert<a class="headerlink" href="#hilbert" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_2d&lt;/span&gt;" href="./#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_2d&lt;/span&gt;" href="./#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_3d&lt;/span&gt;" href="./#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_3d&lt;/span&gt;" href="./#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_encode_2d" href="./#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_decode_2d" href="./#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_encode_3d" href="./#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="hilbert_decode_3d" href="./#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a></li>
 </ul>
 <h4 id="morton">Morton<a class="headerlink" href="#morton" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_encode_2d&lt;/span&gt;" href="./#hilbertsfc.morton_encode_2d"><code>morton_encode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_decode_2d&lt;/span&gt;" href="./#hilbertsfc.morton_decode_2d"><code>morton_decode_2d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_encode_3d&lt;/span&gt;" href="./#hilbertsfc.morton_encode_3d"><code>morton_encode_3d</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_decode_3d&lt;/span&gt;" href="./#hilbertsfc.morton_decode_3d"><code>morton_decode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_encode_2d" href="./#hilbertsfc.morton_encode_2d"><code>morton_encode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_decode_2d" href="./#hilbertsfc.morton_decode_2d"><code>morton_decode_2d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_encode_3d" href="./#hilbertsfc.morton_encode_3d"><code>morton_encode_3d</code></a></li>
+<li><a class="autorefs autorefs-internal" title="morton_decode_3d" href="./#hilbertsfc.morton_decode_3d"><code>morton_decode_3d</code></a></li>
 </ul>
 <h3 id="kernel-accessors">Kernel Accessors<a class="headerlink" href="#kernel-accessors" title="Permanent link">&para;</a></h3>
 <h4 id="hilbert_1">Hilbert<a class="headerlink" href="#hilbert_1" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_hilbert_encode_2d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_hilbert_encode_2d_kernel"><code>get_hilbert_encode_2d_kernel</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_hilbert_decode_2d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_hilbert_decode_2d_kernel"><code>get_hilbert_decode_2d_kernel</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_hilbert_encode_3d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_hilbert_encode_3d_kernel"><code>get_hilbert_encode_3d_kernel</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_hilbert_decode_3d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_hilbert_decode_3d_kernel"><code>get_hilbert_decode_3d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_hilbert_encode_2d_kernel" href="./#hilbertsfc.get_hilbert_encode_2d_kernel"><code>get_hilbert_encode_2d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_hilbert_decode_2d_kernel" href="./#hilbertsfc.get_hilbert_decode_2d_kernel"><code>get_hilbert_decode_2d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_hilbert_encode_3d_kernel" href="./#hilbertsfc.get_hilbert_encode_3d_kernel"><code>get_hilbert_encode_3d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_hilbert_decode_3d_kernel" href="./#hilbertsfc.get_hilbert_decode_3d_kernel"><code>get_hilbert_decode_3d_kernel</code></a></li>
 </ul>
 <h4 id="morton_1">Morton<a class="headerlink" href="#morton_1" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_morton_encode_2d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_morton_encode_2d_kernel"><code>get_morton_encode_2d_kernel</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_morton_decode_2d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_morton_decode_2d_kernel"><code>get_morton_decode_2d_kernel</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_morton_encode_3d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_morton_encode_3d_kernel"><code>get_morton_encode_3d_kernel</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_morton_decode_3d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_morton_decode_3d_kernel"><code>get_morton_decode_3d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_morton_encode_2d_kernel" href="./#hilbertsfc.get_morton_encode_2d_kernel"><code>get_morton_encode_2d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_morton_decode_2d_kernel" href="./#hilbertsfc.get_morton_decode_2d_kernel"><code>get_morton_decode_2d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_morton_encode_3d_kernel" href="./#hilbertsfc.get_morton_encode_3d_kernel"><code>get_morton_encode_3d_kernel</code></a></li>
+<li><a class="autorefs autorefs-internal" title="get_morton_decode_3d_kernel" href="./#hilbertsfc.get_morton_decode_3d_kernel"><code>get_morton_decode_3d_kernel</code></a></li>
 </ul>
 <h3 id="cache-management">Cache Management<a class="headerlink" href="#cache-management" title="Permanent link">&para;</a></h3>
 <ul>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_all_caches&lt;/span&gt;" href="./#hilbertsfc.clear_all_caches"><code>clear_all_caches</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_kernel_caches&lt;/span&gt;" href="./#hilbertsfc.clear_kernel_caches"><code>clear_kernel_caches</code></a></li>
-<li><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_lut_caches&lt;/span&gt;" href="./#hilbertsfc.clear_lut_caches"><code>clear_lut_caches</code></a></li>
+<li><a class="autorefs autorefs-internal" title="clear_all_caches" href="./#hilbertsfc.clear_all_caches"><code>clear_all_caches</code></a></li>
+<li><a class="autorefs autorefs-internal" title="clear_kernel_caches" href="./#hilbertsfc.clear_kernel_caches"><code>clear_kernel_caches</code></a></li>
+<li><a class="autorefs autorefs-internal" title="clear_lut_caches" href="./#hilbertsfc.clear_lut_caches"><code>clear_lut_caches</code></a></li>
 </ul>
 
 
@@ -1546,7 +1556,7 @@
 encode/decode functions, plus matching Morton/z-order helpers, kernel accessors,
 and cache management utilities.</p>
 <p>For GPU acceleration and <code>torch.Tensor</code> inputs, use the optional PyTorch frontend:
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-module-name&quot;&gt;hilbertsfc.torch&lt;/span&gt;" href="../torch/#hilbertsfc.torch"><code>hilbertsfc.torch</code></a>.</p>
+<a class="autorefs autorefs-internal" title="hilbertsfc.torch" href="../torch/#hilbertsfc.torch"><code>hilbertsfc.torch</code></a>.</p>
 
 
 
@@ -1576,7 +1586,7 @@ and cache management utilities.</p>
 
 
 <a href="#hilbertsfc.hilbert_encode_2d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -1607,7 +1617,7 @@ of unsigned indices with the same shape and supports <code>out=</code>.</li>
                 <code>x</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1627,7 +1637,7 @@ of unsigned indices with the same shape and supports <code>out=</code>.</li>
                 <code>y</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1676,7 +1686,7 @@ that covers the input coordinate range.</p>
                 <code>out</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1725,7 +1735,7 @@ effect. If <code>True</code>, a <code>UserWarning</code> is emitted.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1790,7 +1800,7 @@ non-integer input is provided, or if <code>out</code> is used in scalar mode.</p
 
 
 <a href="#hilbertsfc.hilbert_decode_2d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -1821,7 +1831,7 @@ arrays with the same shape and supports <code>out_x=</code> / <code>out_y=</code
                 <code>index</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1871,7 +1881,7 @@ that covers the input index range.</p>
                 <code>out_x</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1891,7 +1901,7 @@ wide enough to hold <code>nbits</code> bits.</p>
                 <code>out_y</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1941,7 +1951,7 @@ effect. If <code>True</code>, a <code>UserWarning</code> is emitted.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>, <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>] | <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>, <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>]</code>
+                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>, <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>] | <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>, <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>]</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2006,7 +2016,7 @@ or if output buffers are inconsistent or have incorrect shapes.</p>
 
 
 <a href="#hilbertsfc.hilbert_encode_3d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -2037,7 +2047,7 @@ an array of unsigned indices with the same shape and supports <code>out=</code>.
                 <code>x</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2057,7 +2067,7 @@ an array of unsigned indices with the same shape and supports <code>out=</code>.
                 <code>y</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2077,7 +2087,7 @@ an array of unsigned indices with the same shape and supports <code>out=</code>.
                 <code>z</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2126,7 +2136,7 @@ that covers the input coordinate range.</p>
                 <code>out</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2175,7 +2185,7 @@ effect. If <code>True</code>, a <code>UserWarning</code> is emitted.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2240,7 +2250,7 @@ non-integer input is provided, or if <code>out</code> is used in scalar mode.</p
 
 
 <a href="#hilbertsfc.hilbert_decode_3d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">hilbert_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
@@ -2272,7 +2282,7 @@ arrays with the same shape and supports <code>out_x=</code>, <code>out_y=</code>
                 <code>index</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
+                  <code><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a> | <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2321,7 +2331,7 @@ that covers the input index range.</p>
                 <code>out_x</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2341,7 +2351,7 @@ wide enough to hold <code>nbits</code> bits.</p>
                 <code>out_y</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2361,7 +2371,7 @@ wide enough to hold <code>nbits</code> bits.</p>
                 <code>out_z</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2411,7 +2421,7 @@ effect. If <code>True</code>, a <code>UserWarning</code> is emitted.</p>
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>, <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>, <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>] | <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>, <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>, <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>]</code>
+                  <code><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>, <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>, <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a>] | <a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a>[<a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>, <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>, <a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a>]</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2477,14 +2487,14 @@ or if output buffers are inconsistent or have incorrect shapes.</p>
 
 
 <a href="#hilbertsfc.morton_encode_2d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_2d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Encode 2D integer coordinates to Morton (Z-order) indices.</p>
 <p>API semantics (parameters, returns, errors) match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_2d&lt;/span&gt;" href="./#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a>.</p>
+<a class="autorefs autorefs-internal" title="hilbert_encode_2d" href="./#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a>.</p>
 <p>This function supports both scalar and array inputs:</p>
 <ul>
 <li><strong>Scalar mode</strong>: if <code>x</code> and <code>y</code> are scalar integers, returns a Python
@@ -2506,14 +2516,14 @@ of unsigned indices with the same shape and supports <code>out=</code>.</li>
 
 
 <a href="#hilbertsfc.morton_decode_2d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_2d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Decode Morton (Z-order) indices to 2D integer coordinates.</p>
 <p>API semantics (parameters, returns, errors) match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_2d&lt;/span&gt;" href="./#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a>.</p>
+<a class="autorefs autorefs-internal" title="hilbert_decode_2d" href="./#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a>.</p>
 <p>This function supports both scalar and array inputs:</p>
 <ul>
 <li><strong>Scalar mode</strong>: if <code>index</code> is a scalar integer, returns <code>(x, y)</code> as
@@ -2535,14 +2545,14 @@ arrays with the same shape and supports <code>out_x=</code> / <code>out_y=</code
 
 
 <a href="#hilbertsfc.morton_encode_3d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_encode_3d</span><span class="p">(</span><span class="n">x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n">z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Encode 3D integer coordinates to Morton (Z-order) indices.</p>
 <p>API semantics (parameters, returns, errors) match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_3d&lt;/span&gt;" href="./#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a>.</p>
+<a class="autorefs autorefs-internal" title="hilbert_encode_3d" href="./#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a>.</p>
 <p>This function supports both scalar and array inputs:</p>
 <ul>
 <li><strong>Scalar mode</strong>: if <code>x</code>, <code>y</code>, and <code>z</code> are scalar integers, returns a
@@ -2564,14 +2574,14 @@ an array of unsigned indices with the same shape and supports <code>out=</code>.
 
 
 <a href="#hilbertsfc.morton_decode_3d" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntArray&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">morton_decode_3d</span><span class="p">(</span><span class="n">index</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_x</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_y</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">out_z</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">parallel</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#bool">bool</a></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span> <span class="o">|</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntArray (hilbertsfc.types.IntArray)" href="../types/types/#hilbertsfc.types.IntArray">IntArray</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Decode Morton (Z-order) indices to 3D integer coordinates.</p>
 <p>API semantics (parameters, returns, errors) match
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_3d&lt;/span&gt;" href="./#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a>.</p>
+<a class="autorefs autorefs-internal" title="hilbert_decode_3d" href="./#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a>.</p>
 <p>This function supports both scalar and array inputs:</p>
 <ul>
 <li><strong>Scalar mode</strong>: if <code>index</code> is a scalar integer, returns <code>(x, y, z)</code> as
@@ -2594,13 +2604,13 @@ arrays with the same shape and supports <code>out_x=</code>, <code>out_y=</code>
 
 
 <a href="#hilbertsfc.get_hilbert_encode_2d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_encode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits2D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_encode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TileNBits2D (hilbertsfc.types.TileNBits2D)" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 2D Hilbert encoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_2d&lt;/span&gt;" href="./#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a> in scalar mode.
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="hilbert_encode_2d" href="./#hilbertsfc.hilbert_encode_2d"><code>hilbert_encode_2d</code></a> in scalar mode.
 It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -2636,7 +2646,7 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
                 <code>tile_nbits</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits2D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="TileNBits2D (hilbertsfc.types.TileNBits2D)" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2698,13 +2708,13 @@ cache-intensive kernels.</p>
 
 
 <a href="#hilbertsfc.get_hilbert_decode_2d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_decode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits2D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_decode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TileNBits2D (hilbertsfc.types.TileNBits2D)" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 2D Hilbert decoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_2d&lt;/span&gt;" href="./#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a> in scalar mode.
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="hilbert_decode_2d" href="./#hilbertsfc.hilbert_decode_2d"><code>hilbert_decode_2d</code></a> in scalar mode.
 It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -2740,7 +2750,7 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
                 <code>tile_nbits</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits2D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a> | None</code>
+                  <code><a class="autorefs autorefs-internal" title="TileNBits2D (hilbertsfc.types.TileNBits2D)" href="../types/types/#hilbertsfc.types.TileNBits2D">TileNBits2D</a> | None</code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2802,13 +2812,13 @@ cache-intensive kernels.</p>
 
 
 <a href="#hilbertsfc.get_hilbert_encode_3d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_encode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits3D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span> <span class="n">lut_dtype</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;LutUIntDTypeLike&lt;/span&gt;" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></span> <span class="o">=</span> <span class="n"><a class="autorefs autorefs-external" title="numpy.uint16" href="https://numpy.org/doc/stable/reference/arrays.scalars.html#numpy.uint16">uint16</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_encode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TileNBits3D (hilbertsfc.types.TileNBits3D)" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span> <span class="n">lut_dtype</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="LutUIntDTypeLike (hilbertsfc.types.LutUIntDTypeLike)" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></span> <span class="o">=</span> <span class="n"><a class="autorefs autorefs-external" title="numpy.uint16" href="https://numpy.org/doc/stable/reference/arrays.scalars.html#numpy.uint16">uint16</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 3D Hilbert encoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_encode_3d&lt;/span&gt;" href="./#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a> in scalar mode
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="hilbert_encode_3d" href="./#hilbertsfc.hilbert_encode_3d"><code>hilbert_encode_3d</code></a> in scalar mode
 and is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -2844,7 +2854,7 @@ and is intended for fusing into your own <code>@numba.njit</code> loops.</p>
                 <code>tile_nbits</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits3D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TileNBits3D (hilbertsfc.types.TileNBits3D)" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2861,7 +2871,7 @@ Defaults to the generally faster 3-bit variant.</p>
                 <code>lut_dtype</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;LutUIntDTypeLike&lt;/span&gt;" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></code>
+                  <code><a class="autorefs autorefs-internal" title="LutUIntDTypeLike (hilbertsfc.types.LutUIntDTypeLike)" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2917,13 +2927,13 @@ per-core L1 data cache of modern CPUs.</p>
 
 
 <a href="#hilbertsfc.get_hilbert_decode_3d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_decode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits3D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span> <span class="n">lut_dtype</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;LutUIntDTypeLike&lt;/span&gt;" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></span> <span class="o">=</span> <span class="n"><a class="autorefs autorefs-external" title="numpy.uint16" href="https://numpy.org/doc/stable/reference/arrays.scalars.html#numpy.uint16">uint16</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_hilbert_decode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">tile_nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="TileNBits3D (hilbertsfc.types.TileNBits3D)" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span> <span class="n">lut_dtype</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="LutUIntDTypeLike (hilbertsfc.types.LutUIntDTypeLike)" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></span> <span class="o">=</span> <span class="n"><a class="autorefs autorefs-external" title="numpy.uint16" href="https://numpy.org/doc/stable/reference/arrays.scalars.html#numpy.uint16">uint16</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 3D Hilbert decoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;hilbert_decode_3d&lt;/span&gt;" href="./#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a> in scalar mode
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="hilbert_decode_3d" href="./#hilbertsfc.hilbert_decode_3d"><code>hilbert_decode_3d</code></a> in scalar mode
 and is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -2959,7 +2969,7 @@ and is intended for fusing into your own <code>@numba.njit</code> loops.</p>
                 <code>tile_nbits</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;TileNBits3D&lt;/span&gt;" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></code>
+                  <code><a class="autorefs autorefs-internal" title="TileNBits3D (hilbertsfc.types.TileNBits3D)" href="../types/types/#hilbertsfc.types.TileNBits3D">TileNBits3D</a></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -2976,12 +2986,12 @@ Defaults to the generally faster 3-bit variant.</p>
                 <code>lut_dtype</code>
             </td>
             <td>
-                  <code><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;LutUIntDTypeLike&lt;/span&gt;" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></code>
+                  <code><a class="autorefs autorefs-internal" title="LutUIntDTypeLike (hilbertsfc.types.LutUIntDTypeLike)" href="../types/types/#hilbertsfc.types.LutUIntDTypeLike">LutUIntDTypeLike</a></code>
             </td>
             <td>
               <div class="doc-md-description">
                 <p>Element dtype used for the internal lookup tables.</p>
-<p>See <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;get_hilbert_encode_3d_kernel&lt;/span&gt;" href="./#hilbertsfc.get_hilbert_encode_3d_kernel"><code>get_hilbert_encode_3d_kernel</code></a> for the performance tradeoff.</p>
+<p>See <a class="autorefs autorefs-internal" title="get_hilbert_encode_3d_kernel" href="./#hilbertsfc.get_hilbert_encode_3d_kernel"><code>get_hilbert_encode_3d_kernel</code></a> for the performance tradeoff.</p>
               </div>
             </td>
             <td>
@@ -3027,13 +3037,13 @@ Defaults to the generally faster 3-bit variant.</p>
 
 
 <a href="#hilbertsfc.get_morton_encode_2d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_encode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_encode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 2D Morton encoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_encode_2d&lt;/span&gt;" href="./#hilbertsfc.morton_encode_2d"><code>morton_encode_2d</code></a> in scalar mode.
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="morton_encode_2d" href="./#hilbertsfc.morton_encode_2d"><code>morton_encode_2d</code></a> in scalar mode.
 It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -3103,13 +3113,13 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
 <a href="#hilbertsfc.get_morton_decode_2d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_decode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_decode_2d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 2D Morton decoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_decode_2d&lt;/span&gt;" href="./#hilbertsfc.morton_decode_2d"><code>morton_decode_2d</code></a> in scalar mode.
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="morton_decode_2d" href="./#hilbertsfc.morton_decode_2d"><code>morton_decode_2d</code></a> in scalar mode.
 It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -3179,13 +3189,13 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
 <a href="#hilbertsfc.get_morton_encode_3d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_encode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_encode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 3D Morton encoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_encode_3d&lt;/span&gt;" href="./#hilbertsfc.morton_encode_3d"><code>morton_encode_3d</code></a> in scalar mode.
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="morton_encode_3d" href="./#hilbertsfc.morton_encode_3d"><code>morton_encode_3d</code></a> in scalar mode.
 It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -3255,13 +3265,13 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
 <a href="#hilbertsfc.get_morton_decode_3d_kernel" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_decode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-type_alias-name&quot;&gt;IntScalar&lt;/span&gt;" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_morton_decode_3d_kernel</span><span class="p">(</span><span class="n">nbits</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-external" title="collections.abc.Callable" href="https://docs.python.org/3/library/collections.abc.html#collections.abc.Callable">Callable</a></span><span class="p">[[</span><span class="n"><a class="autorefs autorefs-internal" title="IntScalar (hilbertsfc.types.IntScalar)" href="../types/types/#hilbertsfc.types.IntScalar">IntScalar</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/stdtypes.html#tuple">tuple</a></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-external" href="https://docs.python.org/3/builtins/functions.html#int">int</a></span><span class="p">]]</span>
 </code></pre></div>
 
     <div class="doc doc-contents ">
 
         <p>Return a Numba-compiled <em>scalar</em> 3D Morton decoder.</p>
-<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;morton_decode_3d&lt;/span&gt;" href="./#hilbertsfc.morton_decode_3d"><code>morton_decode_3d</code></a> in scalar mode.
+<p>This is the low-level kernel used by <a class="autorefs autorefs-internal" title="morton_decode_3d" href="./#hilbertsfc.morton_decode_3d"><code>morton_decode_3d</code></a> in scalar mode.
 It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 
 
@@ -3342,7 +3352,7 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>This does <em>not</em> clear torch-side device LUT caches; for those, see
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_torch_lut_caches&lt;/span&gt;" href="../torch/#hilbertsfc.torch.clear_torch_lut_caches"><code>hilbertsfc.torch.clear_torch_lut_caches</code></a>.</p>
+<a class="autorefs autorefs-internal" title="clear_torch_lut_caches" href="../torch/#hilbertsfc.torch.clear_torch_lut_caches"><code>hilbertsfc.torch.clear_torch_lut_caches</code></a>.</p>
 </details>
 
     </div>
@@ -3388,7 +3398,7 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 <details class="note" open>
   <summary>Notes</summary>
   <p>This does <em>not</em> clear torch-side device LUT caches; for those, see
-<a class="autorefs autorefs-internal" title="&lt;span class=&quot;doc doc-object-name doc-function-name&quot;&gt;clear_torch_lut_caches&lt;/span&gt;" href="../torch/#hilbertsfc.torch.clear_torch_lut_caches"><code>hilbertsfc.torch.clear_torch_lut_caches</code></a>.</p>
+<a class="autorefs autorefs-internal" title="clear_torch_lut_caches" href="../torch/#hilbertsfc.torch.clear_torch_lut_caches"><code>hilbertsfc.torch.clear_torch_lut_caches</code></a>.</p>
 </details>
 
     </div>
@@ -3513,7 +3523,7 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -3521,10 +3531,15 @@ It is intended for fusing into your own <code>@numba.njit</code> loops.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"search":"../../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.instant","navigation.tracking","navigation.indexes","navigation.tabs","navigation.footer","navigation.top","content.code.copy","content.tabs.link"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"alias":true,"default":"latest","provider":"mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.49251538.min.js"></script>
+      <script src="../../assets/javascripts/bundle.9e76c64c.min.js"></script>
+      
       
         <script src="../../javascripts/external-links.js"></script>
       

@@ -4,13 +4,7 @@
         <loc>https://remcofl.github.io/HilbertSFC/main/</loc>
       </url>
       <url>
-        <loc>https://remcofl.github.io/HilbertSFC/main/quickstart/</loc>
-      </url>
-      <url>
         <loc>https://remcofl.github.io/HilbertSFC/main/advanced-usage/</loc>
-      </url>
-      <url>
-        <loc>https://remcofl.github.io/HilbertSFC/main/benchmarks/</loc>
       </url>
       <url>
         <loc>https://remcofl.github.io/HilbertSFC/main/api/</loc>
@@ -22,9 +16,15 @@
         <loc>https://remcofl.github.io/HilbertSFC/main/api/torch/</loc>
       </url>
       <url>
+        <loc>https://remcofl.github.io/HilbertSFC/main/api/types/torch-types/</loc>
+      </url>
+      <url>
         <loc>https://remcofl.github.io/HilbertSFC/main/api/types/types/</loc>
       </url>
       <url>
-        <loc>https://remcofl.github.io/HilbertSFC/main/api/types/torch-types/</loc>
+        <loc>https://remcofl.github.io/HilbertSFC/main/benchmarks/</loc>
+      </url>
+      <url>
+        <loc>https://remcofl.github.io/HilbertSFC/main/quickstart/</loc>
       </url>
 </urlset>
